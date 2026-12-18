@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-docs"
+version = "0.1.0"
+description = "RAG assistant for Finnish public-sector documents, with evaluations as code"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4",
+    "fastapi",
+    "httpx",
+    "uvicorn",
+    "numpy",
+    "openai",
+    "pypdf",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+rag-download-helsinki = "rag_docs.sources.helsinki:main"
+rag-ingest = "rag_docs.ingest:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag_docs"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

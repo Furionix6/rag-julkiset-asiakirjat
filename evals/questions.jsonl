@@ -1,0 +1,9 @@
+{"question": "Mikä on Sophie Mannerheimin koulun perusparannuksen ja laajennuksen rakentamiskustannusten enimmäishinta-arvio?", "expected_doc": "helsinki/kaupunginhallitus/hel-2026-012955-6d4dfba6.md", "must_contain": ["19 997 000"]}
+{"question": "Kuka voitti Hakaniemenrannan tonttien hintakilpailun?", "expected_doc": "helsinki/kaupunginhallitus/hel-2026-000172-7fbada13.md", "must_contain": ["Urban Partners"]}
+{"question": "Kuinka paljon Valtatien 4 parannushankkeen kustannukset kaupungille saavat enintään olla?", "expected_doc": "helsinki/kaupunginhallitus/hel-2026-009915-352456d0.md", "must_contain": ["40 miljoonaa"]}
+{"question": "Paljonko kaupunginhallituksen hyvinvoinnin ja terveyden edistämisen avustuksiin on käytettävissä vuonna 2027?", "expected_doc": "helsinki/kaupunginhallitus/hel-2026-010090-ab6f53a3.md", "must_contain": ["7 250 000"]}
+{"question": "Paljonko asukasosallisuuden pienavustuksiin kohdennetaan määrärahaa vuodelle 2027?", "expected_doc": "helsinki/kaupunginhallitus/hel-2026-010095-bd4a7bf1.md", "must_contain": ["66 160"]}
+{"question": "Mistä päivästä alkaen Hekan tavallisten asuntojen asukasvalinta siirtyy Hekalle?", "expected_doc": "helsinki/kaupunginhallitus/hel-2026-016702-6fdd90bd.md", "must_contain": ["2027"]}
+{"question": "Mikä on Länsi-Herttoniemen lisä- ja väistötilojen vuokrausten kokonaissumma enintään?", "expected_doc": "helsinki/kaupunginhallitus/hel-2026-006394-fdb03795.md", "must_contain": ["6 969 000"]}
+{"question": "Paljonko Asunto Oy Neulapadontie 7:ltä laskutetaan asemakaavan muutoksen laatimis- ja käsittelykustannuksia?", "expected_doc": "helsinki/kaupunginhallitus/hel-2022-013636-738cbfcd.md", "must_contain": ["7 000"]}
+{"question": "Kuka on Suomen jalkapallomaajoukkueen valmentaja?", "expected_doc": null, "must_contain": [], "expect_no_answer": true}

@@ -1,0 +1,43 @@
+# City of Helsinki, Kaupunginhallitus: the decisions the evaluation questions are written against.
+# Download with: rag-download-helsinki --urls data/helsinki-kaupunginhallitus.txt
+# Pinned so evals stay reproducible; "the newest 40" changes every week.
+https://paatokset.hel.fi/fi/asia/0670c53b-a09e-c600-aa4b-a2786e300004
+https://paatokset.hel.fi/fi/asia/3c6618d0-93b5-48a3-b73b-9fdba27938fe
+https://paatokset.hel.fi/fi/asia/6598f8e4-ec27-45c1-9768-ad0dea37d751
+https://paatokset.hel.fi/fi/asia/6d595146-ed81-47f7-b51f-26d621949a57
+https://paatokset.hel.fi/fi/asia/81c44c35-6542-4726-8751-6dcc84fc1b8c
+https://paatokset.hel.fi/fi/asia/bfbcb7c9-ba6a-4c2f-9f6c-4852d5921a42
+https://paatokset.hel.fi/fi/asia/d3029b06-5753-cd86-ab7a-a2786f300003
+https://paatokset.hel.fi/fi/asia/f1bb9149-efcd-c8ba-a903-a2786f20000a
+https://paatokset.hel.fi/fi/asia/hel-2022-013636/738cbfcd-cc3f-4232-a3a6-ab5fb0d31af9
+https://paatokset.hel.fi/fi/asia/hel-2023-004191/6b0fadf2-8a6e-ceb5-b658-a2786e800001
+https://paatokset.hel.fi/fi/asia/hel-2024-012915/b97115a6-43c0-c33e-8ee9-a2786e700000
+https://paatokset.hel.fi/fi/asia/hel-2025-007278/11722a48-a1d5-ca1e-bce8-a2786e400002
+https://paatokset.hel.fi/fi/asia/hel-2025-017408/0a037422-7a92-4814-ba60-0566bdc5870c
+https://paatokset.hel.fi/fi/asia/hel-2025-019622/e7550b9e-5edd-4116-9ae6-2a034254aa70
+https://paatokset.hel.fi/fi/asia/hel-2025-019623/71bf68d6-7d8b-4c3f-ad1d-a1a7168e85f1
+https://paatokset.hel.fi/fi/asia/hel-2025-019625/e2ba6279-7d44-45f5-8571-0f5c72ac12ea
+https://paatokset.hel.fi/fi/asia/hel-2026-000172/7fbada13-0635-ceb1-8712-a2786eb00000
+https://paatokset.hel.fi/fi/asia/hel-2026-006394/fdb03795-5979-4234-a17e-0de94726b86d
+https://paatokset.hel.fi/fi/asia/hel-2026-006887/9713aae7-4d4d-4b3f-85ff-44d3730b1203
+https://paatokset.hel.fi/fi/asia/hel-2026-006887/f87a8f8c-abcd-c7d0-9d77-a2786eb0000b
+https://paatokset.hel.fi/fi/asia/hel-2026-007758/9c6b7f27-6395-ccb1-8d62-a2786f100000
+https://paatokset.hel.fi/fi/asia/hel-2026-009160/7ebfd787-a0b2-ce67-83a1-a2786ed00002
+https://paatokset.hel.fi/fi/asia/hel-2026-009915/352456d0-da81-cc4a-8722-a2786ea00000
+https://paatokset.hel.fi/fi/asia/hel-2026-010090/ab6f53a3-d868-40aa-980b-e61b371835f4
+https://paatokset.hel.fi/fi/asia/hel-2026-010095/bd4a7bf1-1ede-4e2e-891e-29d0384a3da8
+https://paatokset.hel.fi/fi/asia/hel-2026-012955/6d4dfba6-4012-c2fa-b6b3-a2786e900001
+https://paatokset.hel.fi/fi/asia/hel-2026-015313/1d4178fc-f8ee-4615-800b-7ee50e414e97
+https://paatokset.hel.fi/fi/asia/hel-2026-016306/434cb566-a6c1-4a04-9672-1adfdd0b4c16
+https://paatokset.hel.fi/fi/asia/hel-2026-016403/0a3b8449-ddfd-4cba-8b76-de9ff515cc16
+https://paatokset.hel.fi/fi/asia/hel-2026-016702/6fdd90bd-92b8-4eeb-b736-5c7193bc3806
+https://paatokset.hel.fi/fi/asia/hel-2026-016850/2e419202-a067-c2c3-beb0-a2786ee00001
+https://paatokset.hel.fi/fi/asia/hel-2026-017671/2bec8112-1b1e-4b12-9da2-d428aa6e2a90
+https://paatokset.hel.fi/fi/asia/hel-2026-017671/b4436d76-00e4-c745-baeb-a2786e500001
+https://paatokset.hel.fi/fi/asia/hel-2026-018095/000a5fea-a6b2-cc27-b14e-a2786ef00007
+https://paatokset.hel.fi/fi/asia/hel-2026-018205/84e02f13-85cd-cf62-bb05-a2786e600002
+https://paatokset.hel.fi/fi/asia/hel-2026-018305/252dea1f-b020-4606-9067-70cb9228eec9
+https://paatokset.hel.fi/fi/asia/hel-2026-018305/baf52723-3d80-cb34-9af7-a2786f200001
+https://paatokset.hel.fi/fi/asia/hel-2026-018373/75207007-d8fe-4714-88c0-b0d815afbe79
+https://paatokset.hel.fi/fi/asia/hel-2026-019196/8311b0af-a174-4b0e-9812-6d6b7ff0089d
+https://paatokset.hel.fi/fi/asia/hel-2026-019224/531ed5de-43ab-40e2-b3ee-4985f30286b6
